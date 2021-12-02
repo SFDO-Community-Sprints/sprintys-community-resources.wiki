@@ -1,7 +1,7 @@
 Tooling group at the 12/2/2021 mini sprint and proposed the following tooling and architecture.
 
 ## Key design considerations
-- Simple easy, public Public submissions
+- Simple easy, public submissions
 - Simple, lightweight, minimal infrastructure to maintain
 - one or two click review/publishing
 - Easy to add/share maintenance 
