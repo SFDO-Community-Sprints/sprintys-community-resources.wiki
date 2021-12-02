@@ -15,4 +15,12 @@ Google form submissions are reviewed in the google sheet linked to the Google fo
 ## **Resources**
 [This repo](https://github.com/contrafabulists-lessons/google-sheet-to-github-website#the-contrafabulists-website) is connected to [this site](https://contrafabulists-lessons.github.io/google-sheet-to-github-website/), which is the idea we want to replicate.
 
+## **Information Flow**
+- A member of the public fills out a simple form (Google form) with a solution, description, and link to where it is published.
+- Form submission populates a spreadsheet with limited editors/moderators. 
+- When a moderator has vetted the content, it will be pushed to a GitHub Site using javascript that creates a pull request. 
+- When content is published to the Site there is also a post on a Trailblazer Community group (preferably via automation).
+- Further discussion about a resource published on the site can be in that thread. (And there should be a note on the site that discussion about the resource should take place in the TBC post, with a link to that post.)
+- Existence of that thread is also the place where resources could be marked as no longer relevant.
+
 **
