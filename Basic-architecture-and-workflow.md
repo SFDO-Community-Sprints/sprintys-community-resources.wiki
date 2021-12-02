@@ -16,7 +16,7 @@ Google form submissions are reviewed in the google sheet linked to the Google fo
 [This repo](https://github.com/contrafabulists-lessons/google-sheet-to-github-website#the-contrafabulists-website) is connected to [this site](https://contrafabulists-lessons.github.io/google-sheet-to-github-website/), which is the idea we want to replicate.
 
 ## **Information Flow**
-- A member of the public fills out a simple form (Google form) with a solution, description, and link to where it is published.
+- A member of the public fills out a simple form (Google form) with a solution, description, and link to where it is published. (If the solution is not already published somewhere, the form can direct people to "publish" the content in a Trailblazer Community post and then link to that post on the form.)
 - Form submission populates a spreadsheet with limited editors/moderators. 
 - When a moderator has vetted the content, it will be pushed to a GitHub Site using javascript that creates a pull request. 
 - When content is published to the Site there is also a post on a Trailblazer Community group (preferably via automation).
