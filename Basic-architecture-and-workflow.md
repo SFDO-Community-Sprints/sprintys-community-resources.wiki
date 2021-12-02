@@ -21,6 +21,6 @@ Google form submissions are reviewed in the google sheet linked to the Google fo
 - When a moderator has vetted the content, it will be pushed to a GitHub Site using javascript that creates a pull request. 
 - When content is published to the Site there is also a post on a Trailblazer Community group (preferably via automation).
 - Further discussion about a resource published on the site can be in that thread. (And there should be a note on the site that discussion about the resource should take place in the TBC post, with a link to that post.)
-- Existence of that thread is also the place where resources could be marked as no longer relevant.
+- Existence of that thread is also the place where resources could be marked as no longer relevant or in need of update.
 
 **
