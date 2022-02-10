@@ -10,7 +10,7 @@ To enable non-profit organizations to do more with their Salesforce technology b
 
 [Tooling](https://github.com/SFDO-Community-Sprints/resources-best-practices/wiki/Basic-architecture-and-workflow#key-design-considerations)  - This group will focus on the actual resource repository tool and a potential connection with the Trailblazer Community.
 
-[Content - Collecting & Moderating Submissions](https://github.com/SFDO-Community-Sprints/resources-best-practices/wiki/Basic-architecture-and-workflow#collection-of-submissions) - This group will focus on how community members can submit resources and what happens upon submission (moderation)
+[Content - Collecting & Moderating Submissions](https://github.com/SFDO-Community-Sprints/resources-best-practices/wiki/Basic-architecture-and-workflow#collection-of-submissions) - This group will focus on how community members can submit resources and what happens upon submission (moderation).
 
 [Content - Topics & Resource Mining](https://github.com/SFDO-Community-Sprints/resources-best-practices/wiki/Basic-architecture-and-workflow#resources) - This group will focus on building a list of resource topics and gathering an initial set of resources that can be used for prototyping for the other groups.
 
