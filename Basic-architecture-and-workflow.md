@@ -23,7 +23,7 @@ Google form submissions are reviewed in the google sheet linked to the Google fo
 - Further discussion about a resource published on the site can be in that thread. (And there should be a note on the site that discussion about the resource should take place in the TBC post, with a link to that post.)
 - Existence of that thread is also the place where resources could be marked as no longer relevant or in need of update.
 
-## **Tooling Notes/Progress 2/20/2022**
+## **Tooling Notes/Progress - 2/20/2022**
 - Victor Nininger showed a Google Site that displays some columns from a Google Sheet and then is user filterable based on some of the columns. 
 ![image 1](https://user-images.githubusercontent.com/34921581/153501236-f0bc9a5a-80d6-47f0-b863-a8d5285adf8d.png)
 ![image 2](https://user-images.githubusercontent.com/34921581/153501239-ddc39e8f-f085-4782-854c-73eac1ecb3e3.png)
