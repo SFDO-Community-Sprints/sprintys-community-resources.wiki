@@ -32,6 +32,6 @@ Google form submissions are reviewed in the google sheet linked to the Google fo
 - - Raters of content
 - - Approvers of new content
 - - Members/contributors to the sprint group 
-- - When a new row is approved for publication, should be able to have Zapier automatically post about it to the Trailblazer Community
+- When a new row is approved for publication, should be able to have Zapier automatically post about it to the Trailblazer Community
 
 **
