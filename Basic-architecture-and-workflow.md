@@ -34,7 +34,7 @@ Google form submissions are reviewed in the google sheet linked to the Google fo
 - - Members/contributors to the sprint group 
 - When a new row is approved for publication, should be able to have Zapier automatically post about it to the Trailblazer Community
 
-## **Marketing & Sustainability
+## Marketing & Sustainability
 - Updates to the home page of the Wiki with our purpose, the working groups, the leadership team and calls to action. 
 - Marketing timeline
 * Drip campaign with little updates about our sprint results and increasing excitement/interest. 
