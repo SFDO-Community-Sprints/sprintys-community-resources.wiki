@@ -4,7 +4,7 @@
 
 If you have ever heard the words “we can’t possibly be the first ones to ever encounter this!” followed by “well... how do other organizations do it?” then we have something just for you!
 
-To enable non-profit organizations to do more with their Salesforce technology by offering nonprofit staff and consultants in an easy, searchable repository of our community’s best tips, resources and use cases. This will help Salesforce users and builders paint the possibilities of what they can do in their Salesforce org.
+To enable non-profit organizations to do more with their Salesforce technology by offering nonprofit staff and consultants an easy, searchable repository of our community’s best tips, resources and use cases. This will help Salesforce users and builders paint the possibilities of what they can do in their Salesforce org.
 
 ## Ongoing Projects
 
