@@ -27,7 +27,8 @@ Google form submissions are reviewed in the google sheet linked to the Google fo
 * Victor Nininger showed a Google Site that displays some columns from a Google Sheet and then is user filterable based on some of the columns. 
 ![image 1](https://user-images.githubusercontent.com/34921581/153501236-f0bc9a5a-80d6-47f0-b863-a8d5285adf8d.png)
 ![image 2](https://user-images.githubusercontent.com/34921581/153501239-ddc39e8f-f085-4782-854c-73eac1ecb3e3.png)
-* The tooling team is trying to build a proof of concept like this here: https://sites.google.com/view/resourcesandbestpractices/home
+* The tooling team (aka Victor) is trying to build a proof of concept like this here: https://sites.google.com/view/resourcesandbestpractices/home
+  - Post mini-sprint Update: Victor was able to mockup a Data Studio component - https://datastudio.google.com/u/0/reporting/a0399d74-734b-4671-b0e8-7302bbf2e8b0/page/4NalC and add that to the proof of concept - https://sites.google.com/view/resourcesandbestpractices/home
 * This is a very easy setup. The "moderation" process could be as simple as approved moderators copying from the form results sheet onto the sheet that is published on the site. (Or the site could filter to only show rows that have a value in the "Approved for Publication" column.
 * We also discussed getting the ability to rate submissions so that the more helpful/pertinent sort to the top. To open this to a wide community would probably require some authentication or the like, which is a big lift. But another option would be to have a column for "rating" on the spreadsheet. Then there could be a small circle of approved "raters." This would then allow for levels of engagement with this project, from widest to smallest:
   - Readers of the site
