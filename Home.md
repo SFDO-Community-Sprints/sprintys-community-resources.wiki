@@ -8,13 +8,13 @@ To enable non-profit organizations to do more with their Salesforce technology b
 
 ## Ongoing Projects
 
-[Tooling](https://github.com/SFDO-Community-Sprints/resources-best-practices/wiki/Basic-architecture-and-workflow#key-design-considerations) 
+[Tooling](https://github.com/SFDO-Community-Sprints/resources-best-practices/wiki/Basic-architecture-and-workflow#key-design-considerations)  - This group will focus on the actual resource repository tool and a potential connection with the Trailblazer Community.
 
-[Content - Collecting & Moderating Submissions](https://github.com/SFDO-Community-Sprints/resources-best-practices/wiki/Basic-architecture-and-workflow#collection-of-submissions)
+[Content - Collecting & Moderating Submissions](https://github.com/SFDO-Community-Sprints/resources-best-practices/wiki/Basic-architecture-and-workflow#collection-of-submissions) - This group will focus on how community members can submit resources and what happens upon submission (moderation)
 
-[Content - Topics & Resource Mining](https://github.com/SFDO-Community-Sprints/resources-best-practices/wiki/Basic-architecture-and-workflow#resources)
+[Content - Topics & Resource Mining](https://github.com/SFDO-Community-Sprints/resources-best-practices/wiki/Basic-architecture-and-workflow#resources) - This group will focus on building a list of resource topics and gathering an initial set of resources that can be used for prototyping for the other groups.
 
-[Marketing & Sustainability](https://github.com/SFDO-Community-Sprints/resources-best-practices/wiki/Basic-architecture-and-workflow#information-flow)
+[Marketing & Sustainability](https://github.com/SFDO-Community-Sprints/resources-best-practices/wiki/Basic-architecture-and-workflow#information-flow) - This group will focus on developing a recommendation for a marketing strategy for the resource repository, considering both consumption of and submissions to the collection. This group may also work on building out the project wiki and volunteer interest form, TBC group.
 
 ## Leadership Team
 
