@@ -39,7 +39,7 @@ Google form submissions are reviewed in the google sheet linked to the Google fo
 * When a new row is approved for publication, should be able to have Zapier automatically post about it to the Trailblazer Community
 * It looks like the Google Site requires Google Data Studio or some other tool to display the filtered sheet the way we are working on.
 
-## Next Steps
+### Next Steps
 * DONE - Create google site proof of concept - https://sites.google.com/view/resourcesandbestpractices/home
 * Review Google site proof of concept and determine pluses or minuses to each approach (Google sites vs GitHub pages) Determine the best approach for the tooling and if anything is a deal breaker for either solution
 * DONE -  Cori to create a Site "owned" by Salesforce.org - https://sites.google.com/d/10u1uekKLkbOHZrdE_wWtbBQFej4IRSRj/p/1R8lm2ctOdXYOF8IAzHkDWfjwV8QsB6zz/edit
