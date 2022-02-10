@@ -19,3 +19,7 @@ To enable non-profit organizations to do more with their Salesforce technology b
 ## Leadership Team
 
 Jodi Nemser-Abrahams
+
+## How can you help?
+* Join us! Become a volunteer and help out on the next sprint. 
+* Keep your eye out for a form coming out soon to submit your ideas and resources!
