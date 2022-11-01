@@ -1,4 +1,4 @@
-# Welcome to the Resources Best Practices Wiki!
+# Welcome to the Sprinty's Community Resources Wiki!
 
 ## What we're all about
 
