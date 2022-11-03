@@ -27,8 +27,8 @@ Documentation can be found in this Google Drive: [Project Team: Resources & Best
 
 Full Name            | Team Role     | Github Username                                    | Working Group? 
 ------------         | ------------- | -------------                                      |-------------   
-Jodi Nemser-Abrahams
-Rebecca Tasetano   | Group Leaders  | -    | 
+Jodi Nemser-Abrahams|Group Leader| |
+Rebecca Tasetano   | Group Leader  |    | 
 Libby Ziemelis   | Contributor   |                                                    | 
 John Kin | Contributor | |
 Catherine Zheng | Contributor |
@@ -45,6 +45,8 @@ Watt Hamlett |Contributor |
 Ruby Menon |Contributor |
 Debbie Lee |Contributor |
 Maida Rider |Contributor | |
+Cricket Pedersen|Contributor| |
+Nadav Even Chorev|Contributor| |
 
 ## Future Contributions/Ongoing Projects
 [Tooling](https://github.com/SFDO-Community-Sprints/resources-best-practices/wiki/Basic-architecture-and-workflow#key-design-considerations) - This group will focus on the actual resource repository tool and a potential connection with the Trailblazer Community.
