@@ -50,7 +50,10 @@ Full Name            | Team Role     | Github Username                          
 ------------         | ------------- | -------------                                      |-------------   
 Jodi Nemser-Abrahams
 Rebecca Tasetano   | Group Leaders  | -    | 
-Enter persons name   | Contributor   |                                                    | Enter working group name
+Libby Ziemelis   | Contributor   |                                                    | 
+John Kin | Contributor | |
+Catherine Zheng | Contributor |
+Jana Walker | Contributor | |
 
 ## Future Contributions/Ongoing Projects
 [Tooling](https://github.com/SFDO-Community-Sprints/resources-best-practices/wiki/Basic-architecture-and-workflow#key-design-considerations) - This group will focus on the actual resource repository tool and a potential connection with the Trailblazer Community.
