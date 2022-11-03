@@ -113,6 +113,119 @@ Technical setup of the approval process (NOT guidelines for the approval process
 * Added a couple of “new resources” from the list provided to the group to test out list views, etc.
 * Confirmed that on Sprinty’s Community Resources (experience page) not able to see the **Curator Home** when not logged in
 
+### Draft Process
+1. Curator logs in — needs edit permissions for Resource record
+1. List View(s)
+    1. Default: Resources with New Approval Status
+    (and Needs Discussion?)
+    1. Can view All approved submissions
+    1. Can view all unapproved submissions
+    1. All — sortable by variety of fields
+1. Curator clicks link to Resource Detail & reviews Resource
+    1. Selects Approval Status
+        1. Approved
+        1. Denied
+        1. Needs Discussion
+    1. Selects their name from Approved By (defaults to user?)
+    1. Selects Approval Status Date (automated?)
+    1. Enters any relevant Approval Notes
+        1. Require notes for Denied or Needs Discussion
+### TEXT FOR EXPERIENCE PAGE (CURATOR)
+_The list view below shows you new submissions that need review._
+* Click on a resource name to open the detail record.
+* Review the submission and related links.
+* To approve a submission.
+    * Change Approval Status to “Approved”
+    * Update Approved by field with your username
+    * Add current date to Approved date field
+    * Add any relevant notes on your evaluation 
+        * (Note: if status is denied or needs discussion, Notes are required.
+* You can select alternate list views to see other records
+### NEEDS/NEXT ROUNDS
+* Validation rule (FLOW??) if Approval Status = Denied or Needs Discussion
+* Removed resources (outdated, etc): need picklist (or add’l Status?) & Removed Date + Removed Reason
+* Self-assignment (and therefore locking) of individual resources
+* Identifying duplicate submissions
+* Approval button: flow that automates entering curator name, approved date & Approved status
+* Confirmation of approval to submitter (page redirect, email)
+* Email to Curator Queue that new resource has arrived
+* Add flags for out of date submissions
+* Automation to add new curators to the Sprinty Curator Public Group and remove former curators (User.Curator Status = Current or User.Curator Status = Former). Curators use the profile Sprinty’s Community Resources Experience Login User
+* Question to think about: is it worth having a date the resource itself was created (ie, date blog post was written) in addition to submitted date to help identify older/out of date resources?
+## Group 4: The Resources!
+This group is in charge of the forward facing table that will display the resources on the experience site. We’re using the Admin Job Site linked below as inspiration for this table. Also linked below is the current table on the google site. You’ll need to make decisions regarding what information is important to display on the table.
+### Group Members:
+* Lizzy
+* Angel
+* Delilah
+* Rebecca
+### Tasks
+* Create table for viewing/searching resources (see [Admin Job Site](https://awesomeadminjobs-developer-edition.na163.force.com/s/) as example)
+    * Decide what fields are visible on table vs. drilling down into resource
+        * [Current table](https://sites.google.com/view/sprintyslist/home?authuser=0) on google site
+        * Is there even a need to drill into resources, or are the listed fields enough + link
+    * Filtering
+    * Table options:
+        * Datatable flow component
+        * LWC
+        * [Enhanced Lightning Grid ](https://appexchange.salesforce.com/appxListingDetail?listingId=a0N3A00000EVK8iUAH)(used on Admin Job site)
+            * [Recording](https://drive.google.com/file/d/1BQZyjt012c76vCZrT7LJ-wNWXN9UmWWz/view?usp=sharing) of demo with Cassie (around 6 min mark)
+        * List View
+        * Other
+* How individual resources are viewed. Get creative!
+    * Page layout? (viewers can’t edit resources)
+    * Screen flow on record page
+    * LWC on record page
+    * Other
+* Think about:
+    * Potential unauthenticated users to “like” resources, upvote, or add notes. How could this work? Most viewed, bookmarked
+**Visible on the table:**
+* Asset name
+    * NOTE: Is there a way to add link to asset name to consolidate?
+* Industry filter (ex. Nonprofit, Education, both, etc)
+* Source of resource (ex. Salesforce, customer, partner - who submitted it)
+    * NOTE: Need help with this name ;) 
+* Medium / file type
+    * communty post, knowledge article, PDF, video, blog
+* Link to the resource itself
+* Date submitted
+* Flag / submit feedback
+    * A way to ping the submitter if the content is out of date, needs updating
+
+Filtering (not necessarily on the table), but in the filter:
+* Asset name
+    * Equals
+    * Not equals
+    * Starts with
+    * Ends with
+    * Contains
+    * Does not contain
+* Industry
+    * Nonproft
+    * Education
+    * Both
+* Date created (even if something was submitted recently, it may be a 10 year old resource that includes out of date product information)
+
+Language
+
+**Table options**
+* This one is good - nice and simple: https://d5f000009l1udeaa-dev-ed.my.site.com/s/
+    * If this doesn’t take too much maintenance, it should be pretty low lift
+* Page size display up to 100 - that’s good!
+
+
+NEXT STEPS:
+* Add additional filters to the grid
+* Page Layout for drilling down into a resource
+* Providing feedback
+* RESOLVED: Unauthenticated user cannot see the grid
+    * Gave permissions on user profile: [Guest profile](https://sprintyscommunityresources.lightning.force.com/lightning/setup/EnhancedProfiles/page?address=%2F00e4w000001dlk1)
+        * Sortable Data Grid Actions	Read	
+        * Sortable Data Grid Fields	Read
+        * Sortable Data Grid Preferences Read, Create
+        * Sortable Data Grids Read
+        * sortablegrid.sdgController Apex class
+        * Sharing rule Sortable Data Grid: Is ValidEQUALSTrue
 ## Contributors
 
 Full Name            | Team Role     | Github Username                                    | Working Group? 
@@ -120,7 +233,8 @@ Full Name            | Team Role     | Github Username                          
 Jodi Nemser-Abrahams | Group Leader | |
 Rebecca Tasetano   | Group Leader |  | 
 Libby Ziemelis   | Contributor   |                                                    | 
+Shari Carlson | Contributor | |
+Cheri Lovell | Contributor |
 John Kin | Contributor | |
-Catherine Zheng | Contributor |
-Jana Walker | Contributor | |
-Mark Jones | |
+Shira Rascoe | |
+Maida Rider | |
