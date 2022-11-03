@@ -23,9 +23,10 @@
 
 Full Name            | Team Role     | Github Username                                    | Working Group? 
 ------------         | ------------- | -------------                                      |-------------   
-Jodi Nemser-Abrahams
-Rebecca Tasetano   | Group Leaders  | -    | 
+Jodi Nemser-Abrahams | Group Leader | |
+Rebecca Tasetano   | Group Leader |  | 
 Libby Ziemelis   | Contributor   |                                                    | 
 John Kin | Contributor | |
 Catherine Zheng | Contributor |
 Jana Walker | Contributor | |
+Mark Jones | |
