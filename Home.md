@@ -1,5 +1,5 @@
 # Sprinty's Community Resources
-Please replace with your projects name
+
 
 # Project Overview
 ## Vision & Goals
@@ -33,17 +33,18 @@ Libby Ziemelis   | Contributor   |                                              
 John Kin | Contributor | |
 Catherine Zheng | Contributor |
 Jana Walker | Contributor | |
-Mark Jones | |
-Shari Carlson | |
-Cheri Lovell | |
-Michael Kolodner | |
-Sowmya Bhat | |
-Shira Rascoe | |
-Victor Nininger | |
-Cori O'Brien | |
-Watt Hamlett | |
-Ruby Menon | |
-Debbie Lee | |
+Mark Jones |Contributor |
+Shari Carlson |Contributor |
+Cheri Lovell |Contributor|
+Michael Kolodner |Contributor |
+Sowmya Bhat |Contributor |
+Shira Rascoe |Contributor |
+Victor Nininger |Contributor |
+Cori O'Brien |Contributor |
+Watt Hamlett |Contributor |
+Ruby Menon |Contributor |
+Debbie Lee |Contributor |
+Maida Rider |Contributor | |
 
 ## Future Contributions/Ongoing Projects
 [Tooling](https://github.com/SFDO-Community-Sprints/resources-best-practices/wiki/Basic-architecture-and-workflow#key-design-considerations) - This group will focus on the actual resource repository tool and a potential connection with the Trailblazer Community.
