@@ -13,12 +13,12 @@ This will help Salesforce users and builders paint the possibilities of what the
 Non-profit and Education
 
 ## Trailblazer Group or Slack Channel Link (access required)
-Slack channel: [@sprintys-community-resources](https://join.slack.com/share/enQtNDMyMjE1NzMxNjcwOC04OTIyOGEzZWIxNDlhZWQ2OGE5MzI1OGIzYWIyNGVlMGRiOTBiMGRjN2VmNmNiODczYzA2YzkzODJjYzkyMzIz)
+Slack channel: [#sprintys-community-resources](https://join.slack.com/share/enQtNDMyMjE1NzMxNjcwOC04OTIyOGEzZWIxNDlhZWQ2OGE5MzI1OGIzYWIyNGVlMGRiOTBiMGRjN2VmNmNiODczYzA2YzkzODJjYzkyMzIz)
 
 ## How to Contribute:
 * Join us! Become a volunteer and help out on the next sprint.
 * Keep your eye out for a form coming out soon to submit your ideas and resources! 
-Contribute your Nonprofit Admin/Developer, web design, research, and Salesforce Experience Site skills to help this team transition from a [concept Google Site](https://sites.google.com/view/sprintyslist/home) (https://sites.google.com/view/sprintyslist/home) to a new Experience Site.
+Contribute your Nonprofit Admin/Developer, web design, research, and Salesforce Experience Site skills to help this team transition from a [concept Google Site](https://sites.google.com/view/sprintyslist/home) to a new Experience Site.
 
 ## Project Resources and Documentation
 Documentation can be found in this Google Drive: [Project Team: Resources & Best Practices](https://drive.google.com/drive/folders/1XabBitCoFgipcJD4DRPliYBkJSHtNaTu)
