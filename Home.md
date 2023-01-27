@@ -29,24 +29,35 @@ Full Name            | Team Role     | Github Username                          
 ------------         | ------------- | -------------                                      |-------------   
 Jodi Nemser-Abrahams|Group Leader| |
 Rebecca Tasetano   | Group Leader  |    | 
-Libby Ziemelis   | Contributor   |                                                    | 
-John Kin | Contributor | |
 Catherine Zheng | Contributor |
-Jana Walker | Contributor | |
-Mark Jones |Contributor |
-Shari Carlson |Contributor |
 Cheri Lovell |Contributor|
-Michael Kolodner |Contributor |
-Sowmya Bhat |Contributor |
-Shira Rascoe |Contributor |
-Victor Nininger |Contributor |
+Chris Pifer|Contributor| |
 Cori O'Brien |Contributor |
-Watt Hamlett |Contributor |
-Ruby Menon |Contributor |
-Debbie Lee |Contributor |
-Maida Rider |Contributor | |
 Cricket Pedersen|Contributor| |
+Deanne Walters|Contributor| |
+Debbie Lee |Contributor |
+Dodi Friedenberg|Contributor |
+Emma Keeling|Contributor |
+Erin Ramirez|Contributor |
+Jana Walker | Contributor | |
+John Kin | Contributor | |
+Libby Ziemelis   | Contributor   |   
+Maida Rider |Contributor | |
+Mark Jones |Contributor |
+Michael Kolodner |Contributor |
 Nadav Even Chorev|Contributor| |
+Rekha George|Contributor |
+Ruby Menon |Contributor |
+Ryan Beaver|Contributor |
+Sam Knox|Contributor| |
+Sarah Epting|Contributor| |
+Sarah Pilzer|Contributor| |
+Shari Carlson |Contributor |
+Shira Rascoe |Contributor |
+Sowmya Bhat |Contributor |
+Tania Ortiz-Ashby |Contributor |
+Victor Nininger |Contributor |
+Watt Hamlett |Contributor |
 
 ## Future Contributions/Ongoing Projects
 [Tooling](https://github.com/SFDO-Community-Sprints/resources-best-practices/wiki/Basic-architecture-and-workflow#key-design-considerations) - This group will focus on the actual resource repository tool and a potential connection with the Trailblazer Community.
