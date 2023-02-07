@@ -16,9 +16,8 @@ Non-profit and Education
 Slack channel: [#sprintys-community-resources](https://join.slack.com/share/enQtNDMyMjE1NzMxNjcwOC04OTIyOGEzZWIxNDlhZWQ2OGE5MzI1OGIzYWIyNGVlMGRiOTBiMGRjN2VmNmNiODczYzA2YzkzODJjYzkyMzIz)
 
 ## How to Contribute:
-* Join us! Become a volunteer and help out on the next sprint.
-* Keep your eye out for a form coming out soon to submit your ideas and resources! 
-Contribute your Nonprofit Admin/Developer, web design, research, and Salesforce Experience Site skills to help this team transition from a [concept Google Site](https://sites.google.com/view/sprintyslist/home) to a new Experience Site.
+* Join us! Become a volunteer and help out on the next sprint. Contribute your Nonprofit Admin/Developer, web design, research, and Salesforce Experience Site skills to the team!
+* Submit resources: https://sprintyscommunityresources.my.site.com/s/submit-a-resource
 
 ## Project Resources and Documentation
 Documentation can be found in this Google Drive: [Project Team: Resources & Best Practices](https://drive.google.com/drive/folders/1XabBitCoFgipcJD4DRPliYBkJSHtNaTu)
