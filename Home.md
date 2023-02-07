@@ -28,30 +28,40 @@ Documentation can be found in this Google Drive: [Project Team: Resources & Best
 Full Name            | Team Role     | Github Username                                    | Working Group? 
 ------------         | ------------- | -------------                                      |-------------   
 Jodi Nemser-Abrahams|Group Leader| |
-Rebecca Tasetano   | Group Leader  |    | 
+Shira Rascoe|Group Leader||
+Rebecca Tasetano   | Former Group Leader  |    | 
+Bruce Perry|Contributor |
 Catherine Zheng | Contributor |
+Charise Van Liew|Contributor |
 Cheri Lovell |Contributor|
 Chris Pifer|Contributor| |
 Cori O'Brien |Contributor |
-Cricket Pedersen|Contributor| |
+Cricket Pedersen|Contributor| 
+Daniel Gorton|Contributor |
 Deanne Walters|Contributor| |
+Deb Derringer|Contributor|
 Debbie Lee |Contributor |
 Dodi Friedenberg|Contributor |
+Elizabeth Fava|Contributor |
 Emma Keeling|Contributor |
 Erin Ramirez|Contributor |
-Jana Walker | Contributor | |
-John Kin | Contributor | |
-Libby Ziemelis   | Contributor   |   
-Maida Rider |Contributor | |
+Jana Walker | Contributor | 
+John Kin | Contributor | 
+Johnny McInnes|Contributor |
+Kevin Toovey|Contributor |
+Libby Ziemelis   | Contributor   |  
+Maida Rider |Contributor | 
+Marie Clark |Contributor |
 Mark Jones |Contributor |
 Michael Kolodner |Contributor |
-Nadav Even Chorev|Contributor| |
+Nadav Even Chorev|Contributor| 
 Rekha George|Contributor |
 Ruby Menon |Contributor |
 Ryan Beaver|Contributor |
-Sam Knox|Contributor| |
-Sarah Epting|Contributor| |
-Sarah Pilzer|Contributor| |
+Sam Knox|Contributor| 
+Sarah Epting|Contributor| 
+Sarah Pilzer|Contributor| 
+Sarah Specht|Contributor |
 Shari Carlson |Contributor |
 Shira Rascoe |Contributor |
 Sowmya Bhat |Contributor |
