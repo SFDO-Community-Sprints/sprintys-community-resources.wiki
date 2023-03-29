@@ -72,7 +72,7 @@ Instructions for First Pass Review Curators
 ### Step 3: Assign individuals to work on changes. The Assigned To text field is editable once you click through to the record detail. 
 ### Step 4: Review changes as a group and decide if submission can be approved.
 ### Step 5: Note any recurring or thorny issues that should be brought back to the SCR steering team for further discussion.
-* Add your notes, questions and suggestions to the [Virtual Sprint Notes Page](https://github.com/johnckin/introduction-to-github/wiki/Volunteer-Curator-Guide)
+* Add your notes, questions and suggestions to the [Virtual Sprint Notes Page](https://docs.google.com/document/d/15z2nZTMlQ95naTIMP-z-gqKtVEwIwJSN5n4eyykUFik/edit)
 
 
 
