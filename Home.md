@@ -22,7 +22,24 @@ Slack channel: [#sprintys-community-resources](https://join.slack.com/share/enQt
 ## Project Resources and Documentation
 Documentation can be found in this Google Drive: [Project Team: Resources & Best Practices](https://drive.google.com/drive/folders/1XabBitCoFgipcJD4DRPliYBkJSHtNaTu)
 
-## Contributors
+## Trailblazer Community Group Link
+https://trailhead.salesforce.com/trailblazer-community/groups/0F94S000000kQ1NSAU 
+
+## Current Project Team
+
+Full Name            | Team Role     | Github Username                                    | Working Group? 
+------------         | ------------- | -------------                                      |-------------   
+Jodi Nemser-Abrahams   | Group Leader  | [@JodiNA](https://github.com/jodina)    | 
+Shira Rascoe | Group Leader | | 
+John Kin | Steering Committee || Curation
+Deb Derringer | Steering Committee || Curation
+Jana Walker |Steering Committee||Resources
+Michael Kolodner | Steering Committee || Resources
+Tania Ortiz-Ashby | Steering Committee | |Resources
+Sam Knox | Steering Committee || Engagement
+Cheri Lovell | Steering Committee || Engagement
+
+## Past Contributors
 
 Full Name            | Team Role     | Github Username                                    | Working Group? 
 ------------         | ------------- | -------------                                      |-------------   
